@@ -9,5 +9,5 @@ Welcome to the examination-portal wiki!
 ## Installation process
 
 ### Building the application.
-mvn package
-java -jar <package name> server examination.yml
+* mvn package
+* java -jar <package name> server examination.yml
