@@ -11,3 +11,6 @@ Welcome to the examination-portal wiki!
 ### Building the application.
 * mvn package
 * java -jar <package name> server examination.yml
+
+### Install face recognition package.
+* pip3 install face_recognition
